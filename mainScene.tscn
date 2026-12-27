@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://oy67rn0cumj3" path="res://player.tscn" id="1_g4qto"]
 [ext_resource type="PackedScene" uid="uid://cdfgyaa8gbtob" path="res://mapGeneratorManager.tscn" id="2_g4qto"]
+[ext_resource type="PackedScene" uid="uid://cxprrnb7pucbu" path="res://Crate.tscn" id="3_hr5et"]
 
 [node name="Node2D" type="Node2D" unique_id=533716227]
 
@@ -10,3 +11,7 @@ z_index = 1
 position = Vector2(-14, -74)
 
 [node name="Node2D" parent="." unique_id=1663203453 instance=ExtResource("2_g4qto")]
+
+[node name="Area2D" parent="." unique_id=1037854914 instance=ExtResource("3_hr5et")]
+z_index = 17
+position = Vector2(660, 529)
