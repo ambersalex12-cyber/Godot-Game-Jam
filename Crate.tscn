@@ -1,18 +1,3 @@
-[gd_scene format=3 uid="uid://bj8ocoyl0vmxe"]
-
-[ext_resource type="Script" path="res://area_2d.gd" id="1_u684g"]
-[ext_resource type="Texture2D" path="res://pixilart-frames/pixil-frame-0.png" id="2_it0mf"]
-[ext_resource type="Texture2D" path="res://pixilart-frames/pixil-frame-1.png" id="3_tfleb"]
-[ext_resource type="Texture2D" path="res://pixilart-frames/pixil-frame-2.png" id="4_q3cvs"]
-[ext_resource type="Texture2D" path="res://pixilart-frames/pixil-frame-3.png" id="5_12gk2"]
-[ext_resource type="Texture2D" path="res://pixilart-frames/pixil-frame-4.png" id="6_4xji7"]
-[ext_resource type="Texture2D" path="res://pixilart-frames/pixil-frame-5.png" id="7_u3le1"]
-[ext_resource type="Texture2D" path="res://pixilart-frames/pixil-frame-6.png" id="8_umx3t"]
-[ext_resource type="Texture2D" path="res://pixilart-frames/pixil-frame-7.png" id="9_atmso"]
-[ext_resource type="Texture2D" path="res://pixilart-frames/pixil-frame-8.png" id="10_siw0b"]
-[ext_resource type="Texture2D" path="res://pixilart-frames/pixil-frame-9.png" id="11_ndv54"]
-[ext_resource type="Texture2D" path="res://pixilart-frames/pixil-frame-10.png" id="12_o5h7i"]
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_qnuhf"]
 atlas = ExtResource("2_it0mf")
 region = Rect2(0, 0, 29, 29)

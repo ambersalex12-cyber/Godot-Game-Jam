@@ -10,7 +10,6 @@
 [ext_resource type="PackedScene" uid="uid://lfvufdvycbwh" path="res://Room0110.tscn" id="8_esksy"]
 [ext_resource type="PackedScene" uid="uid://c41nhmdf8fflp" path="res://Room1100.tscn" id="9_mim62"]
 [ext_resource type="PackedScene" uid="uid://djdnourjvdx3h" path="res://Room1001.tscn" id="10_knfsd"]
-[ext_resource type="PackedScene" uid="uid://drg0txrwbjwjo" path="res://Room1010.tscn" id="11_aisua"]
 [ext_resource type="PackedScene" uid="uid://tfbsld1c8o10" path="res://Room0101.tscn" id="12_nivu0"]
 
 [sub_resource type="Resource" id="Resource_nsuak"]
@@ -67,7 +66,6 @@ metadata/_custom_type_script = "uid://bdaofcx6hchf8"
 
 [sub_resource type="Resource" id="Resource_ae8cv"]
 script = ExtResource("2_0f11d")
-scene = ExtResource("11_aisua")
 left = true
 right = true
 metadata/_custom_type_script = "uid://bdaofcx6hchf8"
