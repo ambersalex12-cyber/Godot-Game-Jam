@@ -1,3 +1,4 @@
+class_name MapGeneratorManager
 extends Node2D
 
 @export var scenes: Array[RoomData] = []
@@ -20,7 +21,7 @@ var occupiedGrids: Dictionary = {}
 var validDirections: Array[String]
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	generate_map(10)
+	generate_map(2)
 	pass # Replace with function body.
 
 
