@@ -25,3 +25,4 @@ texture = ExtResource("1_4flbx")
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=53667697]
 position = Vector2(537, 569)
+zoom = Vector2(0.2, 0.2)

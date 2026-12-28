@@ -8,34 +8,14 @@
 [ext_resource type="PackedScene" uid="uid://bf5tx33pf0stc" path="res://Room1110.tscn" id="6_8o0h2"]
 [ext_resource type="PackedScene" uid="uid://ban53gt3fvv7t" path="res://Room0011.tscn" id="7_1cakb"]
 [ext_resource type="PackedScene" uid="uid://lfvufdvycbwh" path="res://Room0110.tscn" id="8_esksy"]
+[ext_resource type="PackedScene" uid="uid://cymhc0gpksvkt" path="res://Room0001.tscn" id="9_2fqno"]
 [ext_resource type="PackedScene" uid="uid://c41nhmdf8fflp" path="res://Room1100.tscn" id="9_mim62"]
 [ext_resource type="PackedScene" uid="uid://djdnourjvdx3h" path="res://Room1001.tscn" id="10_knfsd"]
+[ext_resource type="PackedScene" uid="uid://ckrmjhk5f5myn" path="res://Room1000.tscn" id="10_q0pdl"]
 [ext_resource type="PackedScene" uid="uid://drg0txrwbjwjo" path="res://Room1010.tscn" id="11_aisua"]
+[ext_resource type="PackedScene" uid="uid://dwef5jya53gie" path="res://Room0100.tscn" id="11_ys062"]
+[ext_resource type="PackedScene" uid="uid://dqc1467pjxu2e" path="res://Room0010.tscn" id="12_kkia2"]
 [ext_resource type="PackedScene" uid="uid://tfbsld1c8o10" path="res://Room0101.tscn" id="12_nivu0"]
-
-[sub_resource type="Resource" id="Resource_nsuak"]
-script = ExtResource("2_0f11d")
-scene = ExtResource("3_trk8g")
-up = true
-metadata/_custom_type_script = "uid://bdaofcx6hchf8"
-
-[sub_resource type="Resource" id="Resource_trk8g"]
-script = ExtResource("2_0f11d")
-scene = ExtResource("4_mhrvw")
-left = true
-metadata/_custom_type_script = "uid://bdaofcx6hchf8"
-
-[sub_resource type="Resource" id="Resource_ialrg"]
-script = ExtResource("2_0f11d")
-scene = ExtResource("5_1cakb")
-down = true
-metadata/_custom_type_script = "uid://bdaofcx6hchf8"
-
-[sub_resource type="Resource" id="Resource_cucws"]
-script = ExtResource("2_0f11d")
-scene = ExtResource("6_8o0h2")
-right = true
-metadata/_custom_type_script = "uid://bdaofcx6hchf8"
 
 [sub_resource type="Resource" id="Resource_mhrvw"]
 script = ExtResource("2_0f11d")
@@ -79,6 +59,38 @@ up = true
 down = true
 metadata/_custom_type_script = "uid://bdaofcx6hchf8"
 
+[sub_resource type="Resource" id="Resource_fbjom"]
+script = ExtResource("2_0f11d")
+scene = ExtResource("9_2fqno")
+up = true
+left = true
+down = true
+metadata/_custom_type_script = "uid://bdaofcx6hchf8"
+
+[sub_resource type="Resource" id="Resource_o28w7"]
+script = ExtResource("2_0f11d")
+scene = ExtResource("10_q0pdl")
+left = true
+down = true
+right = true
+metadata/_custom_type_script = "uid://bdaofcx6hchf8"
+
+[sub_resource type="Resource" id="Resource_8pqxf"]
+script = ExtResource("2_0f11d")
+scene = ExtResource("11_ys062")
+up = true
+down = true
+right = true
+metadata/_custom_type_script = "uid://bdaofcx6hchf8"
+
+[sub_resource type="Resource" id="Resource_r6tqc"]
+script = ExtResource("2_0f11d")
+scene = ExtResource("12_kkia2")
+up = true
+left = true
+right = true
+metadata/_custom_type_script = "uid://bdaofcx6hchf8"
+
 [sub_resource type="Resource" id="Resource_esksy"]
 script = ExtResource("2_0f11d")
 scene = ExtResource("3_trk8g")
@@ -105,7 +117,7 @@ metadata/_custom_type_script = "uid://bdaofcx6hchf8"
 
 [node name="Node2D2" type="Node2D" unique_id=1663203453]
 script = ExtResource("1_83d3t")
-scenes = Array[ExtResource("2_0f11d")]([SubResource("Resource_nsuak"), SubResource("Resource_trk8g"), SubResource("Resource_ialrg"), SubResource("Resource_cucws"), SubResource("Resource_mhrvw"), SubResource("Resource_1cakb"), SubResource("Resource_8o0h2"), SubResource("Resource_jjff4"), SubResource("Resource_ae8cv"), SubResource("Resource_ud4dn")])
+scenes = Array[ExtResource("2_0f11d")]([SubResource("Resource_mhrvw"), SubResource("Resource_1cakb"), SubResource("Resource_8o0h2"), SubResource("Resource_jjff4"), SubResource("Resource_ae8cv"), SubResource("Resource_ud4dn"), SubResource("Resource_fbjom"), SubResource("Resource_o28w7"), SubResource("Resource_8pqxf"), SubResource("Resource_r6tqc")])
 deadEndScenes = Array[ExtResource("2_0f11d")]([SubResource("Resource_esksy"), SubResource("Resource_mim62"), SubResource("Resource_knfsd"), SubResource("Resource_aisua")])
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2058744507]
