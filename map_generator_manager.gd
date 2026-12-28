@@ -1,6 +1,7 @@
 extends Node2D
 
 @export var scenes: Array[RoomData] = []
+@export var deadEndScenes: Array[RoomData] = []
 const directionVectors = {
 	"up": Vector2i.UP,
 	"left": Vector2i.LEFT,
@@ -15,7 +16,7 @@ var offsetX
 var offsetY
 var enteredFrom = ""
 var currentGridPos: Vector2i = Vector2i.ZERO
-var occupiedGrids: Array[Vector2i] = []
+var occupiedGrids: Dictionary = {}
 var validDirections: Array[String]
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -35,20 +36,19 @@ func generate_map(minimum: float) -> void:
 		offsetX = 0
 		offsetY = 0
 		if scenes.is_empty():
-			return	
+			return
 		if lastRoom:
 			var directions = lastRoomData.get_available_directions(enteredFrom)
-			if directions.is_empty(): return
+			if directions.is_empty(): break
 			for direction in directions:
 				var step = directionVectors[direction]
 				var targetCell = currentGridPos + step
 				if not occupiedGrids.has(targetCell):
 					validDirections.append(direction)
 			if validDirections.is_empty():
-				return
+				break
 			var chosenDirection = validDirections.pick_random()
 			currentGridPos += directionVectors[chosenDirection]
-			occupiedGrids.append(currentGridPos)
 			if chosenDirection == "up": 
 				offsetY = -1
 				enteredFrom = "down"
@@ -70,12 +70,13 @@ func generate_map(minimum: float) -> void:
 					validRooms.append(scene)
 				if scene.right and enteredFrom == "right":
 					validRooms.append(scene)
-			if validRooms.is_empty(): return
+			if validRooms.is_empty(): break
 		else: 
 			validRooms = scenes.duplicate()
 			offsetX = 0
 			offsetY = 0
 		var chosenData = validRooms.pick_random()
+		occupiedGrids[currentGridPos] = chosenData
 		var newRoom = chosenData.scene.instantiate() as Node2D
 		add_child(newRoom)
 		if lastRoom:
@@ -83,3 +84,25 @@ func generate_map(minimum: float) -> void:
 			newRoom.global_position.y = lastRoom.global_position.y + (972 * offsetY)
 		lastRoom = newRoom
 		lastRoomData = chosenData
+	for gridPos in occupiedGrids.keys().duplicate():
+		var roomData = occupiedGrids[gridPos]
+		for direction in roomData.get_available_directions(""):
+			var targetGrid = gridPos + directionVectors[direction]
+			if not occupiedGrids.has(targetGrid):
+				var neededEnterance: String
+				if direction == "up":
+					neededEnterance = "down"
+				if direction == "left":
+					neededEnterance = "right"
+				if direction == "down":
+					neededEnterance = "up"
+				if direction == "right":
+					neededEnterance = "left"	
+				for deadEnd in deadEndScenes:
+					if deadEnd.get(neededEnterance):
+						var newDeadEnd: Node2D = deadEnd.scene.instantiate()
+						add_child(newDeadEnd)
+						newDeadEnd.global_position.x = (targetGrid.x * 1482)
+						newDeadEnd.global_position.y = (targetGrid.y * 972)
+						occupiedGrids[targetGrid] = deadEnd
+						break

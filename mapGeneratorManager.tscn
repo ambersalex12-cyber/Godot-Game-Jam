@@ -77,9 +77,34 @@ up = true
 down = true
 metadata/_custom_type_script = "uid://bdaofcx6hchf8"
 
-[node name="Node2D" type="Node2D" unique_id=1663203453]
+[sub_resource type="Resource" id="Resource_esksy"]
+script = ExtResource("2_0f11d")
+scene = ExtResource("3_trk8g")
+up = true
+metadata/_custom_type_script = "uid://bdaofcx6hchf8"
+
+[sub_resource type="Resource" id="Resource_mim62"]
+script = ExtResource("2_0f11d")
+scene = ExtResource("4_mhrvw")
+left = true
+metadata/_custom_type_script = "uid://bdaofcx6hchf8"
+
+[sub_resource type="Resource" id="Resource_knfsd"]
+script = ExtResource("2_0f11d")
+scene = ExtResource("5_1cakb")
+down = true
+metadata/_custom_type_script = "uid://bdaofcx6hchf8"
+
+[sub_resource type="Resource" id="Resource_aisua"]
+script = ExtResource("2_0f11d")
+scene = ExtResource("6_8o0h2")
+right = true
+metadata/_custom_type_script = "uid://bdaofcx6hchf8"
+
+[node name="Node2D2" type="Node2D" unique_id=1663203453]
 script = ExtResource("1_83d3t")
 scenes = Array[ExtResource("2_0f11d")]([SubResource("Resource_nsuak"), SubResource("Resource_trk8g"), SubResource("Resource_ialrg"), SubResource("Resource_cucws"), SubResource("Resource_mhrvw"), SubResource("Resource_1cakb"), SubResource("Resource_8o0h2"), SubResource("Resource_jjff4"), SubResource("Resource_ae8cv"), SubResource("Resource_ud4dn")])
+deadEndScenes = Array[ExtResource("2_0f11d")]([SubResource("Resource_esksy"), SubResource("Resource_mim62"), SubResource("Resource_knfsd"), SubResource("Resource_aisua")])
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2058744507]
 zoom = Vector2(0.1, 0.1)
