@@ -77,6 +77,9 @@ func generate_map(minimum: float) -> void:
 			offsetY = 0
 		var chosenData = validRooms.pick_random()
 		occupiedGrids[currentGridPos] = chosenData
+		if not chosenData.scene:
+			print("why is you buggin")
+			return
 		var newRoom = chosenData.scene.instantiate() as Node2D
 		add_child(newRoom)
 		if lastRoom:
