@@ -1,6 +1,7 @@
 class_name MapGeneratorManager
 extends Node2D
 
+signal mapGenerated(occupiedGrids: Dictionary)
 @export var Hscenes: Array[RoomData] = []
 @export var scenes: Array[RoomData] = []
 @export var deadEndScenes: Array[RoomData] = []
@@ -201,3 +202,4 @@ func generate_map(minimum: float) -> void:
 						newDeadEnd.global_position.y = (targetGrid.y * 972)
 						occupiedGrids[targetGrid] = deadEnd
 						break
+	mapGenerated.emit(occupiedGrids)
