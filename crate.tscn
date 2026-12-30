@@ -1,0 +1,121 @@
+[gd_scene format=3 uid="uid://cxprrnb7pucbu"]
+
+[ext_resource type="Texture2D" uid="uid://bxfjgl3qurnja" path="res://pixilart-frames/pixil-frame-0.png" id="1_fni7i"]
+[ext_resource type="Script" uid="uid://b4degmuf2tqrs" path="res://crateBreak.gd" id="1_fx5kc"]
+[ext_resource type="Texture2D" uid="uid://cmwryogcivtvm" path="res://pixilart-frames/pixil-frame-1.png" id="2_fx5kc"]
+[ext_resource type="Texture2D" uid="uid://bmmtsspm0bohj" path="res://pixilart-frames/pixil-frame-2.png" id="3_1gw07"]
+[ext_resource type="Texture2D" uid="uid://bctnlpjx8v6k7" path="res://pixilart-frames/pixil-frame-3.png" id="4_gwvh5"]
+[ext_resource type="Texture2D" uid="uid://bfj3rwxlkc71y" path="res://pixilart-frames/pixil-frame-4.png" id="5_opwjn"]
+[ext_resource type="Texture2D" uid="uid://s43knr5u1taj" path="res://pixilart-frames/pixil-frame-5.png" id="6_k7egd"]
+[ext_resource type="Texture2D" uid="uid://c2xanhe48ud38" path="res://pixilart-frames/pixil-frame-6.png" id="7_5rxmt"]
+[ext_resource type="Texture2D" uid="uid://ba84h1f67212o" path="res://pixilart-frames/pixil-frame-7.png" id="8_3f81t"]
+[ext_resource type="Texture2D" uid="uid://crls83cpg6aov" path="res://pixilart-frames/pixil-frame-8.png" id="9_l6c0k"]
+[ext_resource type="Texture2D" uid="uid://muo3g8d1s4ht" path="res://pixilart-frames/pixil-frame-9.png" id="10_et6ct"]
+[ext_resource type="Texture2D" uid="uid://ch20nanfdwoq7" path="res://pixilart-frames/pixil-frame-10.png" id="11_xqcdq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pmomh"]
+atlas = ExtResource("1_fni7i")
+region = Rect2(0, 0, 29, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k05h2"]
+atlas = ExtResource("2_fx5kc")
+region = Rect2(0, 0, 29, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4xtbs"]
+atlas = ExtResource("3_1gw07")
+region = Rect2(0, 0, 29, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h5h36"]
+atlas = ExtResource("4_gwvh5")
+region = Rect2(0, 0, 29, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sa5jn"]
+atlas = ExtResource("5_opwjn")
+region = Rect2(0, 0, 29, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ouqia"]
+atlas = ExtResource("6_k7egd")
+region = Rect2(0, 0, 29, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vxpvx"]
+atlas = ExtResource("7_5rxmt")
+region = Rect2(0, 0, 29, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hjck0"]
+atlas = ExtResource("8_3f81t")
+region = Rect2(0, 0, 29, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a4dp7"]
+atlas = ExtResource("9_l6c0k")
+region = Rect2(0, 0, 29, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yh1wu"]
+atlas = ExtResource("10_et6ct")
+region = Rect2(0, 0, 29, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eh5qe"]
+atlas = ExtResource("11_xqcdq")
+region = Rect2(0, 0, 29, 29)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4417n"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pmomh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k05h2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4xtbs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h5h36")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sa5jn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ouqia")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vxpvx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hjck0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a4dp7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yh1wu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eh5qe")
+}],
+"loop": 1,
+"name": &"CrateBreaking",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uep05"]
+size = Vector2(25, 24)
+
+[node name="Node2D" type="Area2D" unique_id=1076147624]
+scale = Vector2(4.688986, 4.688986)
+collision_mask = 2
+script = ExtResource("1_fx5kc")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=703098311]
+sprite_frames = SubResource("SpriteFrames_4417n")
+animation = &"CrateBreaking"
+
+[node name="Timer" type="Timer" parent="." unique_id=1125026058]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=315388048]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_uep05")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="ready" from="." to="." method="_on_ready"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
