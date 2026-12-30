@@ -69,7 +69,7 @@ func generate_map(minimum: float) -> void:
 			if chosenDirection == "right": 
 				offsetX = 1
 				enteredFrom = "left"
-			if rng.randi_range(1,10) > 6:
+			if rng.randi_range(1,10) > 4:
 				for scene in scenes:
 					if scene.up and enteredFrom == "up":
 						validRooms.append(scene)
