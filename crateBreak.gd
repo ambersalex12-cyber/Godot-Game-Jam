@@ -7,18 +7,21 @@ extends Area2D
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
 
-
-func _on_body_entered(body: Node2D) -> void:
-	animated_sprite_2d.play("Cratebreak")
-	animated_sprite_2d.frame = 0
-	timer.start()
-	collision_shape_2d.queue_free()
+func _on_body_entered(body: CharacterBody2D) -> void:
+	if body.velocity.x > 1400 or body.velocity.x < -1400 or body.velocity.y > 1400 or body.velocity.y < -1400:
+		animated_sprite_2d.frame = 0
+		animated_sprite_2d.play("CrateBreaking")
+		timer.start(.9)
+		collision_shape_2d.queue_free()
 	pass # Replace with function body.
 
 
 func _on_timer_timeout() -> void:
 	queue_free()
+	pass # Replace with function body.
+
+
+func _on_ready() -> void:
+	animated_sprite_2d.frame = 0
 	pass # Replace with function body.
